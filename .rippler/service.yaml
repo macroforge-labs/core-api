@@ -1,0 +1,4 @@
+service: core-api
+organization: macroforge-labs
+version: 1.0.0
+dependencies: []
